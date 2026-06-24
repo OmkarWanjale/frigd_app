@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FridgePulse // Smart Grocery Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrap">
+        <header class="main-banner">
+            <h1>🍏 FridgePulse</h1>
+            <p>Smart Refrigerator Expiry Auditing & Household Meal Planner</p>
+        </header>
+
+        <div class="interface-grid">
+            <section class="card panel-form">
+                <h2>Restock Inventory</h2>
+                <form id="groceryForm">
+                    <div class="input-row">
+                        <label>Ingredient / Item Name</label>
+                        <input type="text" id="itemName" placeholder="e.g., Heavy Cream, Tomatoes" required>
+                    </div>
+                    <div class="input-row">
+                        <label>Food Category</label>
+                        <select id="category">
+                            <option value="Dairy">Dairy</option>
+                            <option value="Vegetables">Vegetables & Greens</option>
+                            <option value="Fruits">Fruits</option>
+                            <option value="Meat & Seafood">Meat & Seafood</option>
+                            <option value="Bakery">Bakery / Bread</option>
+                            <option value="Other">Other / Leftovers</option>
+                        </select>
+                    </div>
+                    <div class="input-row">
+                        <label>Expiration Date</label>
+                        <input type="date" id="expiryDate" required>
+                    </div>
+                    <button type="submit" class="btn-add">Add to Refrigerator</button>
+                </form>
+            </section>
+
+            <section class="card panel-view">
+                <h2>Current Kitchen Inventory Feed</h2>
+                <div id="inventoryContainer" class="inventory-container">
+                    </div>
+            </section>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
